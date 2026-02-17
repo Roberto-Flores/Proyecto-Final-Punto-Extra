@@ -1,0 +1,24 @@
+Desarrollo Proyecto Final Punto Extra
+
+1 Problema del programa
+El inconveninte que se tiene es que solo genera una sola cotizacion, a lo cual si el cliente desea realizar otra cotizacion con diferentes datos dicha accion ya no puede ser procesada.
+
+2. Solucion al inconveniente
+Se procede a realizar las distintas modifaciones al archivo base,al cual se le realiza la implementacion de un bluce para poder automatizar la generacion de cotizaciones, las cuales pueden ser generadas las veces que el cliente quiera si el no decide salirse, tambien se le solicita el ingreso de sus propiedade y su salario a los cuales se le agregara un recargo de diferentes porcentajes, siendo un beneficio para la empresa.
+
+3. Algoritmo basado en el requerimiento:
+
+
+1.Salario base
+
+2.Edad del asegurado
+
+3.Si está casado
+
+4.Edad del cónyuge
+
+5.Cantidad de hijos
+
+6.Propiedades del asegurado
+
+6.Recargos según condiciones
